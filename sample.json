@@ -1,0 +1,92 @@
+[
+  {
+    "topic": "tech",
+    "handle": "DemoLab01",
+    "author": "Xưởng công nghệ",
+    "minutes": 92,
+    "metrics": [
+      18420,
+      3460,
+      648,
+      935
+    ],
+    "text": "Our new speech model runs directly on a phone, even in airplane mode. We tested it on six languages. The next step is to see how well it handles busy streets and regional accents.",
+    "fb": "Mô hình xử lý giọng nói mới của chúng tôi chạy ngay trên điện thoại, kể cả ở chế độ máy bay. Chúng tôi đã thử nghiệm với sáu ngôn ngữ. Bước tiếp theo là kiểm tra khả năng xử lý giọng vùng miền và tiếng ồn trên đường phố.",
+    "x": "Nhóm nghiên cứu đã thử mô hình xử lý giọng nói ngoại tuyến trên điện thoại với sáu ngôn ngữ."
+  },
+  {
+    "topic": "world",
+    "handle": "DemoWorld02",
+    "author": "Bản đồ thế giới",
+    "minutes": 184,
+    "metrics": [
+      15240,
+      2810,
+      150,
+      550
+    ],
+    "text": "Three coastal cities are sharing tide measurements in real time. An open dashboard will let residents check the water level in their own neighborhoods.",
+    "fb": "Ba thành phố ven biển đang chia sẻ dữ liệu thủy triều theo thời gian thực. Người dân sẽ có thể theo dõi mực nước tại khu vực mình sống qua bảng dữ liệu công khai.",
+    "x": "Ba thành phố ven biển chia sẻ dữ liệu thủy triều theo thời gian thực để người dân có thể theo dõi mực nước."
+  },
+  {
+    "topic": "biz",
+    "handle": "DemoMarket03",
+    "author": "Góc thị trường",
+    "minutes": 330,
+    "metrics": [
+      9820,
+      2530,
+      235,
+      427
+    ],
+    "text": "Our survey of 400 small retailers found that half now offer repairs alongside new products. The survey covers just two cities, so it may not reflect the national trend.",
+    "fb": "Khảo sát của chúng tôi với 400 nhà bán lẻ nhỏ cho thấy một nửa hiện cung cấp cả dịch vụ sửa chữa bên cạnh việc bán sản phẩm mới. Khảo sát chỉ bao gồm hai thành phố nên có thể chưa phản ánh xu hướng cả nước.",
+    "x": "Trong 400 nhà bán lẻ nhỏ được khảo sát tại hai thành phố, một nửa cung cấp thêm dịch vụ sửa chữa."
+  },
+  {
+    "topic": "tech",
+    "handle": "DemoDev04",
+    "author": "Nhật ký lập trình",
+    "minutes": 490,
+    "metrics": [
+      9513,
+      1343,
+      180,
+      723
+    ],
+    "text": "We moved the search index to a background worker. On our test machine the editor now opens in 0.9 seconds, down from 2.4 seconds.",
+    "fb": "Chúng tôi đã chuyển việc lập chỉ mục tìm kiếm sang một tiến trình chạy nền. Trên máy thử nghiệm, trình soạn thảo giờ mở trong 0,9 giây, giảm từ 2,4 giây.",
+    "x": "Chuyển việc lập chỉ mục sang chạy nền giúp trình soạn thảo mở trong 0,9 giây thay vì 2,4 giây trên máy thử nghiệm."
+  },
+  {
+    "topic": "biz",
+    "handle": "DemoBiz05",
+    "author": "Kinh doanh hôm nay",
+    "minutes": 703,
+    "metrics": [
+      7833,
+      1050,
+      216,
+      333
+    ],
+    "text": "A pilot program will let 80 local shops pool orders for packaging. Participants expect to spend less on transport, but results are still pending.",
+    "fb": "Một chương trình thí điểm sẽ cho phép 80 cửa hàng địa phương đặt mua bao bì chung. Các cửa hàng kỳ vọng giảm chi phí vận chuyển nhưng vẫn chưa có kết quả.",
+    "x": "80 cửa hàng sẽ thử đặt bao bì chung để tiết kiệm phí vận chuyển. Kết quả vẫn chưa có."
+  },
+  {
+    "topic": "world",
+    "handle": "DemoEarth06",
+    "author": "Chuyện năm châu",
+    "minutes": 885,
+    "metrics": [
+      3020,
+      870,
+      118,
+      156
+    ],
+    "text": "A network of public libraries is testing a shared digital library card across four countries. It will initially cover only public-domain books.",
+    "fb": "Một mạng lưới thư viện công cộng đang thử nghiệm thẻ thư viện số dùng chung ở bốn quốc gia. Ban đầu, thẻ chỉ áp dụng cho sách thuộc phạm vi công cộng.",
+    "x": "Các thư viện tại bốn quốc gia thử nghiệm thẻ số dùng chung, trước mắt dành cho sách thuộc phạm vi công cộng."
+  }
+]

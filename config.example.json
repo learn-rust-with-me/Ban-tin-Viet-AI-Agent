@@ -1,0 +1,13 @@
+{
+  "X_BEARER_TOKEN": "",
+  "X_USER_TOKEN": "",
+  "X_USERNAME": "",
+  "FB_PAGE_ID": "",
+  "FB_PAGE_TOKEN": "",
+  "FB_GRAPH_VERSION": "v27.0",
+  "OPENAI_API_KEY": "",
+  "OPENAI_MODEL": "gpt-6.3-astra",
+  "PER_PAGE": 40,
+  "PAGES": 1,
+  "TOP": 3
+}

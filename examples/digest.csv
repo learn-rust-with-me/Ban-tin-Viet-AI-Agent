@@ -1,0 +1,2 @@
+username,tweet_id,created_at,text,original_url,Topic
+ExampleAccount,1234567890123456789,2024-01-01T01:00:00Z,"Example, not used as source",https://x.com/ExampleAccount/status/1234567890123456789,tech
